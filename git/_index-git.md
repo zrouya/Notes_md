@@ -17,6 +17,9 @@ Notes sur l'usage quotidien de git.
 ## Merge
 
 - [[git-fast-forward]] — avancer le pointeur sans commit de merge (`--ff` / `--no-ff` / `--ff-only`)
+- [[git-pull-ff-only]] — `pull.ff only` : refuser les merges automatiques quand le local a divergé
+- [[git-revert]] — annuler un commit (ou un merge avec `-m`) par un commit inverse
+- [[git-operation-en-cours]] — repérer un merge/revert/rebase interrompu (`UU`, `DU`…) et l'annuler (`--abort`)
 
 ## Rebase & historique
 
@@ -26,6 +29,11 @@ Notes sur l'usage quotidien de git.
 - [[git-pull-rebase]] — récupérer le distant sans commit de merge
 - [[git-push-force-with-lease]] — pousser après réécriture d'historique sans écraser autrui
 - [[git-reflog]] — filet de sécurité pour revenir à un état précédant un rebase
+
+## Synchronisation avec le distant
+
+- [[git-divergence-local-distant]] — avance/retard, commits propres au local, diff de contenu, `--contains`
+- [[git-reset-hard-origin]] — jeter le local et réaligner sur `origin/main`
 
 ## Remotes & SSH
 

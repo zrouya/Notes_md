@@ -25,3 +25,4 @@ git config --global pull.rebase true
 
 - [[git-rebase]]
 - [[git-rebase-vs-merge]]
+- [[git-pull-ff-only]]

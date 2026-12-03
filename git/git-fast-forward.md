@@ -50,3 +50,4 @@ git merge feature    # devient un simple fast-forward
 - [[git-rebase-vs-merge]]
 - [[git-rebase]]
 - [[git-switch]]
+- [[git-pull-ff-only]]

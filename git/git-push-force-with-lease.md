@@ -24,3 +24,4 @@ Après un [[git-rebase]] / `--amend`, les hashes locaux diffèrent du distant �
 - [[git-rebase]]
 - [[git-rebase-interactif]]
 - [[git-reflog]]
+- [[git-reset-hard-origin]]
