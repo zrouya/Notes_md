@@ -196,7 +196,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "jwt",
+                "query": "ssh",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -309,7 +309,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fe75f1da8468c043",
+  "active": "e85768a37c52157f",
   "lastOpenFiles": [
     "securite/jwt/jwt-claims.md",
     "securite/jwt/_index-jwt.md",
