@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "git/git-ssh-fonctionnement.md",
+                "file": "git/git-ssh-plusieurs-comptes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -42,7 +42,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "git-ssh-fonctionnement"
+              "title": "git-ssh-plusieurs-comptes"
             }
           }
         ],
@@ -195,6 +195,8 @@
   },
   "active": "0e51c3ad96b46a78",
   "lastOpenFiles": [
+    "git/_index-git.md",
+    "git/git-ssh-fonctionnement.md",
     "ssh/ssh-vue-ensemble.md",
     "reseau/Secure shell (SSH).md",
     "ssh/ssh-architecture-protocole.md",
@@ -223,8 +225,6 @@
     "azure/entra-scopes-vs-app-roles.md",
     "azure/entra-access-token-versions.md",
     "securite/jwt/jwt-decoder.md",
-    "securite/jwt/jwt-pieges-securite.md",
-    "securite/jwt/oauth-grant-types.md",
     "securite/jwt",
     "ssh",
     "reseau/ip-publique-vs-privee.md.tmp.134640.752761ad1906",
