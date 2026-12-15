@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "git/git-ssh-plusieurs-comptes.md",
+                "file": "dotnet/conteneurisation-d-applications-net-core.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -42,7 +42,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "git-ssh-plusieurs-comptes"
+              "title": "conteneurisation-d-applications-net-core"
             }
           }
         ],
@@ -80,7 +80,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ssh",
+                "query": "\"dotnet build\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -195,6 +195,7 @@
   },
   "active": "0e51c3ad96b46a78",
   "lastOpenFiles": [
+    "git/git-ssh-plusieurs-comptes.md",
     "git/_index-git.md",
     "git/git-ssh-fonctionnement.md",
     "ssh/ssh-vue-ensemble.md",
@@ -224,7 +225,6 @@
     "azure/apim-validate-jwt.md",
     "azure/entra-scopes-vs-app-roles.md",
     "azure/entra-access-token-versions.md",
-    "securite/jwt/jwt-decoder.md",
     "securite/jwt",
     "ssh",
     "reseau/ip-publique-vs-privee.md.tmp.134640.752761ad1906",
