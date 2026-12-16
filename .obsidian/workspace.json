@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ssh/ssh-architecture-protocole.md",
+                "file": "ssh/ssh-connexion-deroule.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ssh-architecture-protocole"
+              "title": "ssh-connexion-deroule"
             }
           }
         ],
@@ -198,6 +198,7 @@
   },
   "active": "ccaa49eb3b2c944f",
   "lastOpenFiles": [
+    "ssh/ssh-architecture-protocole.md",
     "ssh/ssh-vue-ensemble.md",
     "ssh/ssh-agent.md",
     "ssh/ssh-authentification-cle-publique.md",
@@ -209,7 +210,6 @@
     "git/git-ssh-plusieurs-comptes.md",
     "git/_index-git.md",
     "reseau/Secure shell (SSH).md",
-    "ssh/ssh-architecture-protocole.md",
     "ssh/ssh-connexion-deroule.md",
     "tls/securite-https-hsts-pinning-mitm.md",
     "_index/_accueil.md",
