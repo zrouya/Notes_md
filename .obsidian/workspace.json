@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -105,8 +105,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -197,13 +196,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "debbf0ab1600c6f6",
+  "active": "ccaa49eb3b2c944f",
   "lastOpenFiles": [
+    "ssh/ssh-agent.md",
+    "ssh/ssh-vue-ensemble.md",
     "ssh/ssh-authentification-cle-publique.md",
     "git/git-ssh-fonctionnement.md",
     "git/git-ssh-vs-https.md",
     "ssh/_index-ssh.md",
-    "ssh/ssh-vue-ensemble.md",
     "ssh/ssh-host-key-known-hosts.md",
     "dotnet/conteneurisation-d-applications-net-core.md",
     "git/git-ssh-plusieurs-comptes.md",
@@ -228,7 +228,6 @@
     "securite/jwt/jwt-audience-attaques.md.tmp.34128.1493c6603b1f",
     "securite/jwt/jwt-audience-issuer.md.tmp.34128.08c444643fe2",
     "azure/entra-access-token-claims.md",
-    "IaC/azure-oidc-workload-identity.md",
     "securite/jwt",
     "ssh",
     "reseau/ip-publique-vs-privee.md.tmp.134640.752761ad1906",
