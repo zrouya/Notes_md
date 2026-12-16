@@ -38,6 +38,8 @@ Secure Shell : protocole, flux, clés, agent, configuration client et tunnels.
 | [[git-ssh-fonctionnement]] | `git-upload-pack` / `git-receive-pack`, compte `git@` partagé |
 | [[git-ssh-vs-https]] | Reconnaître le transport d'un remote, en changer, diagnostic |
 | [[git-ssh-plusieurs-comptes]] | Deux comptes sur la même forge via des alias `Host` |
+| [[gitlab-ssh-mise-en-place]] | Procédure GitLab de bout en bout : clé, déclaration, config, test |
+| [[git-remotes-https-vers-ssh]] | Script : migrer en masse les remotes HTTPS vers SSH |
 
 ## Liens transverses
 

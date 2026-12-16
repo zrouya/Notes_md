@@ -38,7 +38,9 @@ Notes sur l'usage quotidien de git.
 ## Remotes & SSH
 
 - [[git-ssh-fonctionnement]] — ce que git exécute via ssh (`git-upload-pack` / `git-receive-pack`), flux d'un push
-- [[git-ssh-vs-https]] — reconnaître le transport d'un remote, en changer, diagnostiquer
+- [[gitlab-ssh-mise-en-place]] — procédure GitLab : clé, déclaration, `~/.ssh/config`, test `ssh -T`
+- [[git-ssh-vs-https]] — reconnaître le transport d'un remote, en changer (`set-url`, `insteadOf`), diagnostiquer
+- [[git-remotes-https-vers-ssh]] — snippet PowerShell : migrer en masse les dépôts clonés en HTTPS
 - [[git-ssh-plusieurs-comptes]] — deux comptes sur la même forge avec des alias `~/.ssh/config`
 - [[ssh-agent-windows]] — ne plus retaper la passphrase (service Windows + `core.sshCommand`)
 - Protocole SSH en détail : [[_index-ssh|Index — SSH]]

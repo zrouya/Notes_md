@@ -21,7 +21,14 @@ Réécriture globale (toutes les URLs HTTPS d'un hôte passent en SSH) :
 
 ```bash
 git config --global url."git@gitlab.example.com:".insteadOf "https://gitlab.example.com/"
+# variante : SSH seulement pour les push, fetch reste en HTTPS
+git config --global url."git@gitlab.example.com:".pushInsteadOf "https://gitlab.example.com/"
 ```
+
+- `insteadOf` s'applique aux dépôts existants, aux futurs clones et aux sous-modules, sans rien modifier dans les dépôts.
+- La réécriture est **invisible** : `git remote -v` affiche toujours l'URL HTTPS. Penser à `git config --get-regexp '^url\.'` lors d'un diagnostic.
+- Pour réécrire réellement les remotes de nombreux dépôts : [[git-remotes-https-vers-ssh]].
+- Après la bascule, supprimer les jetons HTTPS du Gestionnaire d'identifiants Windows (entrées `git:https://<hote>`).
 
 ## Comparaison
 
@@ -42,5 +49,6 @@ git config --global url."git@gitlab.example.com:".insteadOf "https://gitlab.exam
 ## Voir aussi
 
 - [[git-ssh-fonctionnement]]
+- [[gitlab-ssh-mise-en-place]]
 - [[ssh-agent-windows]]
 - [[HTTP(S)]]

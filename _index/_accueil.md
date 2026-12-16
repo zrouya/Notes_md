@@ -44,6 +44,7 @@ Point d'entrée du vault. Chaque domaine a son *Map of Content* qui liste ses no
 | [[_index-gitlab-ci\|GitLab CI]] | Jobs, variables, pipelines |
 | [[_index-outils\|Outils]] | yq, openssl, profilers, CLI |
 | [[_index-mcp\|MCP]] | Model Context Protocol |
+| [[_index-snippets\|Snippets]] | Blocs de code réutilisables (migration de remotes git, validations CI) |
 
 ## Personnel
 
